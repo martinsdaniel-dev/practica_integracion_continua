@@ -4,3 +4,5 @@ Compilar:
 Ejecutar:
     java -cp compilados com.iescastelar.DemoCalculadora
     
+Para ejecutar el detector de bugs:
+    java -jar lib/spotbugs-4.10.5/lib/spotbugs.jar -textui compilados
