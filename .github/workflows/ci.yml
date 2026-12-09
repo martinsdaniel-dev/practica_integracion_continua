@@ -44,3 +44,11 @@ jobs:
       - name: Generar Documentacion
         run: |
           javadoc -d docs -author -version fuentes/com/iescastelar/*.java
+
+      - name: Subir la documentacion al repo
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+      - name: Desplegar Pages de github
+        uses: actions/deploys-pages@v5
