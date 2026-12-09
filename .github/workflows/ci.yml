@@ -40,3 +40,7 @@ jobs:
       - name: Ejecutar SpotBugs
         run: |
           java -jar lib/spotbugs-4.10.5/lib/spotbugs.jar -textui compilados
+
+      - name: Generar Documentacion
+        run: |
+          javadoc -d docs -author -version fuentes/com/iescastelar/*.java
